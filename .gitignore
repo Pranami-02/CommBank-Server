@@ -10,7 +10,7 @@ autom4te.cache/
 *.tar.gz
 tarballs/
 test-results/
-
+Secrets.json
 # Mac bundle stuff
 *.dmg
 *.app
@@ -403,5 +403,6 @@ ASALocalRun/
 
 # Local History for Visual Studio
 .localhistory/
+
 
 
